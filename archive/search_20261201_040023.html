@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper Tracker Daily Reading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body class="theme-light">
+  <a class="skip-link" href="#main-content">跳转到正文</a>
+
+  <header class="page-header">
+    <div class="header-main">
+      <p class="header-topline">
+        POWER BY
+        <a class="powered-by-link" href="https://github.com/RainerSeventeen/paper-tracker" target="_blank" rel="noopener noreferrer">
+          RainerSeventeen/paper-tracker
+        </a>
+      </p>
+      <h1>文献阅读简报</h1>
+      <p class="header-meta">生成时间：2026-12-01 04:00:23</p>
+      <div class="report-stats">
+        <p><span>3</span> 个查询主题</p>
+        <p><span>9</span> 篇候选论文</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="expand-all" type="button" aria-label="展开所有论文详情">展开全部</button>
+      <button id="collapse-all" type="button" aria-label="折叠所有论文详情">折叠全部</button>
+      <button id="theme-toggle" type="button" aria-label="切换暗色模式">切换暗色模式</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="查询导航">
+      <p class="sidebar-title">文献目录</p>
+      <p class="sidebar-note">按查询主题快速定位</p>
+    </aside>
+    <main id="main-content" class="content">
+      <section id="query-query" class="query-section" data-query-label="多模态大模型" data-paper-count="3">
+  <header class="query-header">
+    <h2>多模态大模型</h2>
+    <p class="query-count">3 papers</p>
+  </header>
+  <div class="query-content">
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 1</p>
+    <h3 class="paper-title">CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</h3>
+    <p class="paper-authors">Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen, Sicheng Xu, Xingyuming Liu, Qingwen Yang, Huizhi Liang, Lingyu Kong, Zili Lin, Huanshuo Dong, Zhiyan Zhang, Qixiu Li, ZhiYuan Feng, Yuchen Lin, Yizhong Zhang, Hao Chen, Lijun Sun, Chenren Xu, Ziqing GU, Xin Jin, Baining Guo, Jiaolong Yang</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.RO</strong> · cs.AI · cs.CV · cs.LG</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>本文提出CogACT2，一个仅2.4B参数的简单通用VLA模型，通过统一相机空间动作、引入ImageAct监督扩展和有效预训练，在仿真与真实机器人任务上超越多种先进模型，证明简单架构结合可扩展监督即可实现强通用操作能力。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.37948v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.37948v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>当前VLA研究趋向复杂模型与多样先验，作者希望探究简单通用VLA架构通过有效监督与预训练能达到何种性能上限。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>CogACT2结合视觉语言模型与动作Transformer，总参数2.4B；整理异构机器人演示并通过鲁棒标定将动作统一到相机空间；提出ImageAct，利用场景几何将静态图像转换为机器人运动目标以扩展监督。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在多个仿真基准上优于广泛先进模型，并在三台真实机器人的双臂操作与灵巧手任务上表现强劲；分析验证了ImageAct的有效性及关键训练与推理选择对VLA性能的贡献。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>简单VLA架构通过可扩展监督与有效预训练即可实现强通用操作能力，无需依赖复杂模型设计。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 2</p>
+    <h3 class="paper-title">COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</h3>
+    <p class="paper-authors">Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai, Weinan Zhang</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.RO</strong> · cs.AI · cs.CV</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>COMPASS通过将VLM智能体的推理编译为动作空间上的状态势场，在运行时评估并修正冻结视觉运动策略提出的动作块，实现无需智能体实时查询的灵巧操作，在四个真实双臂任务上将平均成功率从6.7%提升至76.7%。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.37941v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.37941v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy&#x27;s action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent&#x27;s decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy&#x27;s reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>日常操作任务同时需要推理与灵巧性：VLM智能体擅长处理模糊指令、区分目标与干扰物、跟踪进度和规划空间布局，但速度慢且粗糙，不适合实时控制；视觉运动策略则相反，实时性强但缺乏高层推理能力。因此需要一种方法桥接智能体推理与灵巧控制。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>提出COMPASS框架：执行前，智能体对指令和场景进行推理，将决策编译为策略动作空间上的有状态势场；运行时，该势场评估冻结视觉运动策略提出的每个动作块，保留有进展的块，修正偏离智能体决策的块，并在接近目标时让策略完全控制。控制回路中无需查询智能体，保持执行流畅并保留策略在接触丰富操作中的反应性和鲁棒性。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在四个真实世界双臂任务上，COMPASS将平均成功率从6.7%提升至76.7%。进一步实验突出了智能体推理与策略运动技能的互补作用。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>COMPASS通过编译任务势场有效桥接了智能体推理与灵巧控制，在无需实时智能体查询的情况下显著提升操作成功率，证明了高层推理与底层运动策略互补结合的价值。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 3</p>
+    <h3 class="paper-title">Neurosymbolic disaster assessment from satellite imagery</h3>
+    <p class="paper-authors">Arushi Gupta, Tianyuan Huang, Zhecheng Wang, Joy Hsu, Jiajun Wu</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI · cs.LG</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>SIREN是一个神经符号框架，通过从卫星图像预测建筑和道路等实体属性，并结合显式推理来回答灾害评估中的多样化问题，在准确性、效率和灵活性上优于现有基线。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.37905v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.37905v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>灾后响应者需要利用卫星图像快速评估损害并指导大规模响应，但随着优先级变化，他们需要及时回答关于受灾区域的问题（如多少房屋被毁、道路阻塞密度等），而准确高效地回答这些问题仍具挑战性。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>提出SIREN，一个神经符号框架，从卫星图像预测建筑和道路等实体属性，并通过显式推理组合这些预测来回答多样问题；通过跨问题复用中间结果减少计算。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在涵盖六种类型的15场灾害中，SIREN比最先进的遥感基础模型和前沿视觉语言模型更准确地估计计数，在组合多个条件的问题上误差降低7.7-28.9%；与基线相比减少模型计算4.4-27.7倍；能从有限标注中有效学习，并无需事件特定校准即可迁移到三场灾害。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>SIREN为灾害评估提供了一种准确、高效且灵活的方法。</p></div>
+  </details>
+</article>
+  </div>
+</section>
+
+<section id="query-query-2" class="query-section" data-query-label="视频多模态理解" data-paper-count="3">
+  <header class="query-header">
+    <h2>视频多模态理解</h2>
+    <p class="query-count">3 papers</p>
+  </header>
+  <div class="query-content">
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 1</p>
+    <h3 class="paper-title">Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning</h3>
+    <p class="paper-authors">Md Salman Shamil, Md Adnan Arefeen</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.CL</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>该论文指出，仅凭任务准确率不变无法证明视频大模型视觉token剪枝的有效性，因为预测结果可能大幅变化；建议评估时加入均匀随机对照和配对、长度鲁棒的行为度量。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.37419v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.37419v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Visual tokens dominate the KV cache of Video-LLMs, making their pruning a common efficiency strategy whose validity is typically established by showing that task accuracy is preserved. A flat accuracy curve does not imply preserved behaviour: across twelve pruning configurations on NExT-QA, up to 27% of predictions change while accuracy moves only marginally. Accuracy also fails to separate uniform-random selection from attention-based criteria, whereas a paired, label-free divergence measure against the model&#x27;s own full-cache generation separates them with a clear margin. On MSR-VTT captioning, pruned captions become far less able to identify which video they describe (R@1 33.0% to 15.4%) and more generic in vocabulary, and truncating full-cache captions to the same length does not reproduce this loss. The reference-based metrics we report show no consistent degradation, tracking caption length instead of content. We recommend that pruning evaluations report a uniform-random control alongside any attention-based criterion, together with at least one paired, length-robust behavioural measure.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>视觉token主导Video-LLM的KV缓存，剪枝是常见效率策略，但其有效性通常仅通过任务准确率保持来验证；作者质疑这种评估方式的充分性。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>在NExT-QA上测试十二种剪枝配置，比较预测变化与准确率变化；使用配对、无标签的散度度量对比剪枝与全缓存生成；在MSR-VTT字幕任务上分析剪枝对视频识别能力和词汇通用性的影响，并与截断全缓存字幕对照。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>NExT-QA上最多27%预测改变而准确率仅微动；准确率无法区分均匀随机与基于注意力的选择，而配对散度度量能清晰区分；MSR-VTT上剪枝字幕视频识别R@1从33.0%降至15.4%且词汇更通用，截断全缓存字幕不能复现该损失；参考指标无一致退化，仅跟踪字幕长度。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>剪枝评估应报告均匀随机对照和至少一个配对、长度鲁棒的行为度量，而非仅依赖准确率或参考指标。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 2</p>
+    <h3 class="paper-title">Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026</h3>
+    <p class="paper-authors">Andreas Goulas, Ioannis Patras, Vasileios Mezaris</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>本文提出一种面向视频LLM的并行推理时缩放方法，通过在不同时空分辨率下并行生成并共享logits，结合自一致性解码与少样本提示，在TREC 2026视频问答任务中提升多选与开放生成性能，且延迟影响适中。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.37299v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.37299v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniques that increase inference-time compute via multiple parallel generations. In this paper, we present a novel parallel scaling approach for Video LLMs with reasoning, developed for the CERTH-ITI participation in the TREC 2026 Video Question Answering (VQA) track. We address both multiple-choice (MC) and open-ended answer generation (AG) video QA tasks, which require spatio-temporal reasoning and audio-visual understanding. In contrast to prior work that uses a fixed spatio-temporal resolution across all parallel generation streams, our proposed approach observes the input video under varying spatio-temporal resolutions to capture complementary aspects of the input signal. Information is shared between the $P$ parallel streams by averaging the logits at each decoding step. Motivated by self-consistency decoding, we perform up to $D$ sequential generation attempts, each conditioned on $P$ jointly processed streams, and rank the accepted answers by frequency. For the AG task, we perform training-free adaptation via few-shot prompting by independently sampling examples for each stream and generation attempt, further increasing the diversity of the parallel generations. We report and analyze the results of 4 AG and 5 MC runs submitted to TREC 2026, observing performance gains for the main two-stream parallel configurations over the single-stream Chain-of-Thought baselines. Finally, we report approximate run durations and recorded generation times per submitted answer, observing a modest latency impact when scaling to $P=2$ parallel generations.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>现有并行推理时缩放方法在所有并行生成流中使用固定时空分辨率，未能充分利用视频信号中互补的时空信息；本文旨在通过变化时空分辨率观察输入视频，提升视频LLM的时空推理与音视频理解能力。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>对输入视频采用不同时空分辨率进行P路并行生成，每步解码时对logits取平均实现流间信息共享；受自一致性解码启发，进行最多D次顺序生成尝试，每次基于P路联合处理流，并按答案频率排序；开放生成任务采用免训练少样本提示，每流和每次尝试独立采样示例以增加多样性。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在TREC 2026提交的4个开放生成和5个多选运行中，主要双流并行配置相比单流思维链基线取得性能提升；报告了运行时长与生成时间，扩展至P=2时延迟影响适中。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>变化时空分辨率的并行推理时缩放能有效提升视频LLM在视频问答中的表现，双流配置在性能与延迟间取得较好平衡，为视频LLM推理时缩放提供了新思路。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 3</p>
+    <h3 class="paper-title">Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning</h3>
+    <p class="paper-authors">Zinuo Li, Yongxin Guo, Xin Li, Hao Tan, Zhao Zhong, Liefeng Bo, Mohammed Bennamoun, Farid Boussaid, Qiuhong Ke</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.CL</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>提出SODA框架，利用VideoLLM自身的任务不对称性和信息不对称性，通过双流审计与自监督在线策略蒸馏，让模型自我批判并精炼视频描述，无需昂贵标注或外部教师。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.36990v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.36990v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Video captioning directly reflects a Video Large Language Model&#x27;s perception, making caption fidelity a strong proxy for audio-visual grounding. Existing approaches often rely on costly annotations or stronger external teachers, limiting scalability. In this paper, we instead explore whether a VideoLLM can improve its own captions by exploiting structure already present within the model through self-supervision. Our exploration builds on two asymmetries we observe in current VideoLLMs. The first is a task asymmetry: captioning requires broad open-ended perception, whereas question answering narrows reasoning to specific dimensions. The second is an information asymmetry: the same model reasons more reliably with richer context or higher-fidelity audio-visual inputs. Motivated by these observations, we propose SODA (Self-Supervised On-Policy Distillation via Dual-Stream Auditing), a framework that enables a VideoLLM to critique and refine its own captions. A student first produces an initial caption from a low-budget video view, followed by a dual-stream audit: a Caption QA Stream identifies factual errors, and a Video QA Stream detects omitted content. Conditioned on this Revision QA Bank, a teacher using a larger input budget rewrites the caption, and the refined outputs are distilled back into the student. Experiments suggest that, despite training only on the captioning objective, SODA improves caption fidelity, reduces hallucination, and remains competitive on general video understanding.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>视频描述直接反映VideoLLM的感知能力，描述保真度是音视频 grounding 的强代理。现有方法依赖昂贵标注或更强外部教师，可扩展性受限。作者探索VideoLLM能否利用模型内部已有结构，通过自监督提升自身描述质量。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>SODA（Self-Supervised On-Policy Distillation via Dual-Stream Auditing）：学生模型从低预算视频视图生成初始描述；双流审计中，Caption QA Stream识别事实错误，Video QA Stream检测遗漏内容；基于Revision QA Bank，使用更大输入预算的教师模型重写描述；精炼输出蒸馏回学生模型。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>实验表明，尽管仅用描述目标训练，SODA提升了描述保真度、减少了幻觉，并在通用视频理解任务上保持竞争力。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>VideoLLM可通过自监督利用内部结构自我改进描述，SODA框架有效且无需外部标注或教师，为可扩展的视频描述保真度提升提供了新途径。</p></div>
+  </details>
+</article>
+  </div>
+</section>
+
+<section id="query-rag" class="query-section" data-query-label="多模态检索与 RAG" data-paper-count="3">
+  <header class="query-header">
+    <h2>多模态检索与 RAG</h2>
+    <p class="query-count">3 papers</p>
+  </header>
+  <div class="query-content">
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 1</p>
+    <h3 class="paper-title">OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection</h3>
+    <p class="paper-authors">Siyuan Dai, Jing Hao, Jiahao Bao, Xinpeng Lu, Yuxuan Fan, Liang You, Shuaibo Li, Jie Huang, Ming Hu, Kuo Feng Hung, Liang Zhan</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-11-27</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>该论文提出OralDetect Suite，一个用于跨模态开放词汇口腔病变检测的开放模型家族，通过构建大规模口腔图像-文本对数据集并引入模态特殊标记和模态条件语义校准模块，解决了通用视觉-语言模型在口腔领域跨模态临床场景中语义混淆的问题，并在新构建的基准上超越通用和领域特定基线。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2611.36898v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2611.36898v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Vision-language foundation models excel on general-domain, vision-centric benchmarks, yet computer-aided oral image analysis is clinically important and practical but remains underexplored. General models lack oral domain knowledge, and oral diagnosis relies on multiple fine-grained semantics. Especially in the cross-modality clinical setting, where the same textual concept maps to different visual evidence across modalities, e.g., ``caries&#x27;&#x27; denotes a discolored surface in an intraoral photograph but a radiolucency on a radiograph. Consequently, general-domain detectors transfer poorly, and naively fine-tuning general foundation models with multi-modal datasets may conflate text semantics with visual semantics. To this end, we present OralDetect Suite, an open model family for open-vocabulary oral condition detection across modalities. We curate and purify 718,839 dental image-text pairs, 466,951 of them diagnostic images from eight modalities, and pretrain OralDetect, which couples an OralCLIP vision-language model with an OralBERT text encoder. To address the cross-modality gap, we inject a modality special token into the vision tower and a modality-conditioned semantic calibration module into the text tower. We further build cross-modality benchmarks for open-vocabulary detection and vision-language retrieval. Our proposed OralDetect family surpasses general-domain and domain-specific baselines on both benchmarks. All data, benchmarks, and models will be released to the community.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>通用视觉-语言基础模型在通用领域视觉基准上表现优异，但计算机辅助口腔图像分析临床重要且实用却探索不足。通用模型缺乏口腔领域知识，口腔诊断依赖多粒度语义，尤其在跨模态临床场景中，同一文本概念在不同模态下对应不同视觉证据（如“龋齿”在口内照片中为变色表面，在X光片中为透射区），导致通用检测器迁移效果差，朴素微调通用基础模型可能混淆文本语义与视觉语义。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>构建并清洗718,839个牙科图像-文本对（其中466,951张为来自八种模态的诊断图像），预训练OralDetect模型，耦合OralCLIP视觉-语言模型与OralBERT文本编码器。为解决跨模态差距，在视觉塔中注入模态特殊标记，在文本塔中引入模态条件语义校准模块。进一步构建跨模态开放词汇检测和视觉-语言检索基准。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>提出的OralDetect系列在两个基准上均超越通用领域和领域特定基线。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>OralDetect Suite有效解决了口腔跨模态开放词汇检测中的领域知识和语义混淆问题，所有数据、基准和模型将开源发布以促进社区发展。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 2</p>
+    <h3 class="paper-title">ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport</h3>
+    <p class="paper-authors">Quoc-Khang Tran, Minh-Thien Nguyen, Nguyen-Khang Pham</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-02-26</p>
+      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI · cs.CL</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>本文提出ViCLIP-OT，一种面向越南语图文检索的视觉-语言基础模型，通过结合CLIP式对比学习与相似图正则化最优传输损失（SIGROT）来增强跨模态全局一致性并缓解模态鸿沟，在三个越南语基准上均优于CLIP和SigLIP基线。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2602.22678v2" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2602.22678v2" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://doi.org/10.1007/s00138-026-01956-0" target="_blank" rel="noopener noreferrer">DOI</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Image-text retrieval has become a fundamental component in intelligent multimedia systems; however, most existing vision-language models are optimized for highresource languages and remain suboptimal for low-resource settings such as Vietnamese. This work introduces ViCLIP-OT, a foundation vision-language model specifically designed for Vietnamese image-text retrieval. The proposed framework integrates CLIP-style contrastive learning with a Similarity-Graph Regularized Optimal Transport (SIGROT) loss to enhance global cross-modal consistency and mitigate modality gap issues. Extensive experiments on three Vietnamese benchmarks (UITOpenViIC, KTVIC, and Crossmodal-3600) demonstrate that ViCLIP-OT consistently outperforms CLIP and SigLIP baselines in both in-domain and zero-shot settings. On UIT-OpenViIC, the model achieves an average Recall@K of 67.34%, improving upon CLIP by 5.75 percentage points. In zero-shot evaluation on Crossmodal-3600, ViCLIPOT surpasses CLIP by 11.72 percentage points. Embedding-space analysis further confirms improved alignment and reduced modality gap. The results indicate that integrating SIGROT provides an effective and scalable strategy for cross-modal retrieval in low-resource languages, offering practical implications for intelligent multimedia retrieval systems in Vietnamese and other underrepresented linguistic contexts.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>现有视觉-语言模型主要针对高资源语言优化，在越南语等低资源场景下表现欠佳，亟需专门面向越南语图文检索的模型。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>提出ViCLIP-OT框架，将CLIP式对比学习与相似图正则化最优传输损失（SIGROT）相结合，以增强全局跨模态一致性并缓解模态鸿沟问题。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在UIT-OpenViIC、KTVIC和Crossmodal-3600三个越南语基准上，ViCLIP-OT在域内和零样本设置下均持续优于CLIP和SigLIP基线；UIT-OpenViIC上平均Recall@K达67.34%，较CLIP提升5.75个百分点；Crossmodal-3600零样本评估中较CLIP提升11.72个百分点；嵌入空间分析证实对齐改善且模态鸿沟减小。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>集成SIGROT为低资源语言跨模态检索提供了一种有效且可扩展的策略，对越南语及其他代表性不足语言环境的智能多媒体检索系统具有实际意义。</p></div>
+  </details>
+</article>
+<article class="paper-card" data-paper-card>
+  <header class="paper-head">
+    <p class="paper-index">No. 3</p>
+    <h3 class="paper-title">ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge</h3>
+    <p class="paper-authors">Yijie Lin, Guofeng Ding, Haochen Zhou, Haobin Li, Mouxing Yang, Xi Peng</p>
+    <div class="paper-meta-inline">
+      <p class="meta-item"><span>Source</span>arxiv</p>
+      <p class="meta-item"><span>Published</span>2026-02-10</p>
+      <p class="meta-item"><span>Updated</span>2026-11-26</p>
+    </div>
+    <p class="paper-tldr"><span>TLDR</span>论文提出ARK基准，从知识领域和推理技能两个维度诊断多模态检索，发现知识密集与推理密集检索间存在显著差距，细粒度视觉与空间推理是持续瓶颈。</p>
+  </header>
+  <div class="paper-links has-links">
+    <a class="paper-link" href="https://arxiv.org/pdf/2602.09839v3" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2602.09839v3" target="_blank" rel="noopener noreferrer">Abstract</a>
+  </div>
+  <details class="paper-details" data-paper-details>
+    <summary class="details-summary">
+      <span>阅读摘要与笔记</span>
+      <span class="summary-hint">点击展开</span>
+    </summary>
+    <div class="detail-block">
+      <h4>Abstract</h4>
+      <p>Existing multimodal retrieval benchmarks largely emphasize semantic matching on daily-life images and offer limited diagnostics of professional knowledge and complex reasoning. To address this gap, we introduce ARK, a benchmark designed to analyze multimodal retrieval from two complementary perspectives: (i) knowledge domains (five domains with 17 subtypes), which characterize the content and expertise retrieval relies on, and (ii) reasoning skills (six categories), which characterize the type of inference over multimodal evidence required to identify the correct candidate. Specifically, ARK evaluates retrieval with both unimodal and multimodal queries and candidates, covering 16 heterogeneous visual data types. To avoid shortcut matching during evaluation, most queries are paired with targeted hard negatives that require multi-step reasoning. We evaluate 25 representative text-based and multimodal retrievers and observe a pronounced gap between knowledge- and reasoning-intensive retrieval, with fine-grained visual and spatial reasoning as persistent bottlenecks. We further show that enhancements such as re-ranking, rewriting, and agentic retrieval yield consistent gains, but substantial headroom remains.</p>
+    </div>
+    <div class="detail-block"><h4>Motivation</h4><p>现有多模态检索基准主要关注日常图像的语义匹配，缺乏对专业知识与复杂推理的诊断能力。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>构建ARK基准，包含5个知识领域（17个子类型）和6类推理技能，支持单模态与多模态查询及候选，覆盖16种异构视觉数据类型；多数查询配有针对性强负例以避免捷径匹配，并评估25个代表性文本与多模态检索器。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>知识密集与推理密集检索间存在明显差距，细粒度视觉与空间推理是持续瓶颈；重排序、重写和智能体检索等增强手段带来一致增益，但仍存在较大提升空间。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>ARK为多模态检索提供了知识域与推理技能的双视角诊断，揭示了现有检索器在复杂推理上的不足，并指出未来改进方向。</p></div>
+  </details>
+</article>
+  </div>
+</section>
+    </main>
+  </div>
+
+  <script src="./assets/interactive.js"></script>
+</body>
+</html>
