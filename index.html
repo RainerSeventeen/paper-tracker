@@ -21,7 +21,7 @@
         </a>
       </p>
       <h1>文献阅读简报</h1>
-      <p class="header-meta">生成时间：2026-12-01 04:00:23</p>
+      <p class="header-meta">生成时间：2026-12-15 04:00:16</p>
       <div class="report-stats">
         <p><span>3</span> 个查询主题</p>
         <p><span>9</span> 篇候选论文</p>
@@ -49,19 +49,18 @@
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 1</p>
-    <h3 class="paper-title">CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</h3>
-    <p class="paper-authors">Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen, Sicheng Xu, Xingyuming Liu, Qingwen Yang, Huizhi Liang, Lingyu Kong, Zili Lin, Huanshuo Dong, Zhiyan Zhang, Qixiu Li, ZhiYuan Feng, Yuchen Lin, Yizhong Zhang, Hao Chen, Lijun Sun, Chenren Xu, Ziqing GU, Xin Jin, Baining Guo, Jiaolong Yang</p>
+    <h3 class="paper-title">ArcheOne-3D: Grounding Any 3D Object in the Wild</h3>
+    <p class="paper-authors">Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.RO</strong> · cs.AI · cs.CV · cs.LG</p>
+      <p class="meta-item"><span>Published</span>2026-12-11</p>
+      <p class="meta-item"><span>Updated</span>2026-12-11</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>本文提出CogACT2，一个仅2.4B参数的简单通用VLA模型，通过统一相机空间动作、引入ImageAct监督扩展和有效预训练，在仿真与真实机器人任务上超越多种先进模型，证明简单架构结合可扩展监督即可实现强通用操作能力。</p>
+    <p class="paper-tldr"><span>TLDR</span>本文提出ArcheOne-3D，一个3D原生多模态大语言模型，将MLLM范式从2D图像-语言理解扩展到指令引导的3D物体定位，可直接输出结构化3D边界框，并构建了大规模3D定位数据集，在多项基准上优于专用单目3D定位与空间理解模型。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.37948v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.37948v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.19038v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.19038v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -70,30 +69,30 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.</p>
+      <p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>当前VLA研究趋向复杂模型与多样先验，作者希望探究简单通用VLA架构通过有效监督与预训练能达到何种性能上限。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>CogACT2结合视觉语言模型与动作Transformer，总参数2.4B；整理异构机器人演示并通过鲁棒标定将动作统一到相机空间；提出ImageAct，利用场景几何将静态图像转换为机器人运动目标以扩展监督。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>在多个仿真基准上优于广泛先进模型，并在三台真实机器人的双臂操作与灵巧手任务上表现强劲；分析验证了ImageAct的有效性及关键训练与推理选择对VLA性能的贡献。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>简单VLA架构通过可扩展监督与有效预训练即可实现强通用操作能力，无需依赖复杂模型设计。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>现有MLLM大多以2D为中心，难以满足需与物理世界交互的空间智能系统需求，因为此类系统中的指令应关联3D空间中的物体，2D范式在空间感知与定位上存在根本不足。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>提出3D原生MLLM ArcheOne-3D：输入图像与自然语言指令，识别指令所指物体并直接输出结构化3D边界框，同时可解析深度输入以增强空间感知；引入四类基于自然语言指令的3D定位任务及基于标签和2D提示的传统任务，覆盖语义推理与空间理解；构建含858K图像与深度图、4.69M个3D框、8.50M指令-响应对（平均每图5.47个框）的大规模数据集。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在七种指令类型和四个定位基准上的大量实验表明，ArcheOne-3D优于专用单目3D定位模型和空间理解模型，展现出较强的指令理解与空间定位能力；基于其构建的VLA模型在RoboTwin2.0上成功率提升4.2%。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>ArcheOne-3D验证了3D原生MLLM在指令引导3D物体定位上的有效性，具备向下游具身任务迁移的潜力，代码已开源。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 2</p>
-    <h3 class="paper-title">COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</h3>
-    <p class="paper-authors">Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai, Weinan Zhang</p>
+    <h3 class="paper-title">SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images</h3>
+    <p class="paper-authors">Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.RO</strong> · cs.AI · cs.CV</p>
+      <p class="meta-item"><span>Published</span>2026-12-11</p>
+      <p class="meta-item"><span>Updated</span>2026-12-11</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>COMPASS通过将VLM智能体的推理编译为动作空间上的状态势场，在运行时评估并修正冻结视觉运动策略提出的动作块，实现无需智能体实时查询的灵巧操作，在四个真实双臂任务上将平均成功率从6.7%提升至76.7%。</p>
+    <p class="paper-tldr"><span>TLDR</span>该论文提出SCHetch基准，用于评估视觉语言模型从图像重建PCB原理图的能力，包含2171个真实硬件设计样本；评估13个代表性VLM后发现，即使最强模型GPT-6-Astra在检索模式下的平均网表Jaccard也仅为51.9%，表明复杂工程任务对VLM能力组合构成严峻挑战。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.37941v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.37941v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.19037v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.19037v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -102,30 +101,29 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy&#x27;s action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent&#x27;s decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy&#x27;s reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io</p>
+      <p>Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>日常操作任务同时需要推理与灵巧性：VLM智能体擅长处理模糊指令、区分目标与干扰物、跟踪进度和规划空间布局，但速度慢且粗糙，不适合实时控制；视觉运动策略则相反，实时性强但缺乏高层推理能力。因此需要一种方法桥接智能体推理与灵巧控制。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>提出COMPASS框架：执行前，智能体对指令和场景进行推理，将决策编译为策略动作空间上的有状态势场；运行时，该势场评估冻结视觉运动策略提出的每个动作块，保留有进展的块，修正偏离智能体决策的块，并在接近目标时让策略完全控制。控制回路中无需查询智能体，保持执行流畅并保留策略在接触丰富操作中的反应性和鲁棒性。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>在四个真实世界双臂任务上，COMPASS将平均成功率从6.7%提升至76.7%。进一步实验突出了智能体推理与策略运动技能的互补作用。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>COMPASS通过编译任务势场有效桥接了智能体推理与灵巧控制，在无需实时智能体查询的情况下显著提升操作成功率，证明了高层推理与底层运动策略互补结合的价值。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>视觉语言模型在视觉理解方面取得进展，但其理解复杂视觉工件并构建实用工程设计的能力仍缺乏探索；PCB原理图重建需要识别电路符号、网络标签和连线，推理元素关系并生成结构化代码，是检验VLM端到端工程能力的理想任务。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>构建SCHetch基准，包含来自真实硬件设计的2171个样本；任务要求模型识别参考图像中的数百个视觉元素（电路符号、网络标签、连线），推理元素间关系，并生成可产出原生KiCad原理图设计的结构化Python代码；从符号检索、电气规则合规性、布局重叠和网表准确性四个维度评估13个代表性VLM。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>即使最强模型也难以忠实复现电路连接性；最佳模型GPT-6-Astra在检索模式重建下的平均网表Jaccard仅为51.9%；错误存在于重建流程的多个步骤中。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>复杂工程任务需要VLM多种能力的组合，SCHetch提供了具有挑战性的端到端能力测试，揭示了当前VLM在复杂视觉工件理解与工程设计构建方面的显著不足。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 3</p>
-    <h3 class="paper-title">Neurosymbolic disaster assessment from satellite imagery</h3>
-    <p class="paper-authors">Arushi Gupta, Tianyuan Huang, Zhecheng Wang, Joy Hsu, Jiajun Wu</p>
+    <h3 class="paper-title">What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models</h3>
+    <p class="paper-authors">Matteo Morellini, Francesco Gentile, Davide Talon, Elisa Ricci, Lorenzo Vaquero</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI · cs.LG</p>
+      <p class="meta-item"><span>Published</span>2026-12-11</p>
+      <p class="meta-item"><span>Updated</span>2026-12-11</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>SIREN是一个神经符号框架，通过从卫星图像预测建筑和道路等实体属性，并结合显式推理来回答灾害评估中的多样化问题，在准确性、效率和灵活性上优于现有基线。</p>
+    <p class="paper-tldr"><span>TLDR</span>WeFix通过机制解释发现CLIP中的未知捷径，并利用闭式权重编辑定向移除虚假属性影响，无需偏差先验或任务图像即可提升最差组准确率。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.37905v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.37905v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.18990v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.18990v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -134,12 +132,12 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.</p>
+      <p>Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mechanistic explanations to guide targeted weight edits. Starting from class names, WeFix first identifies what spurious attributes the model relies on through human-readable terms, then locates where they are encoded by tracing their influence to fine-grained attention components. It then reveals why the shortcut influences predictions by isolating components that prioritize spurious attributes over class evidence, and selectively removes their influence through a closed-form weight edit. WeFix requires neither prior knowledge of the bias nor task images. When unlabeled images are available, WeFix+ grounds the same process in visual evidence. Across three benchmarks and nine CLIP backbones, WeFix improves mean worst-group accuracy by 11.3 points over the strongest baseline without a bias prior, while making the targeted computations interpretable.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>灾后响应者需要利用卫星图像快速评估损害并指导大规模响应，但随着优先级变化，他们需要及时回答关于受灾区域的问题（如多少房屋被毁、道路阻塞密度等），而准确高效地回答这些问题仍具挑战性。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>提出SIREN，一个神经符号框架，从卫星图像预测建筑和道路等实体属性，并通过显式推理组合这些预测来回答多样问题；通过跨问题复用中间结果减少计算。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>在涵盖六种类型的15场灾害中，SIREN比最先进的遥感基础模型和前沿视觉语言模型更准确地估计计数，在组合多个条件的问题上误差降低7.7-28.9%；与基线相比减少模型计算4.4-27.7倍；能从有限标注中有效学习，并无需事件特定校准即可迁移到三场灾害。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>SIREN为灾害评估提供了一种准确、高效且灵活的方法。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>视觉语言模型可能依赖虚假上下文而非类别定义性视觉特征进行预测；现有事后去偏方法虽能抑制捷径，但未明确移除内容、位置及是否损失有用类别证据。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>WeFix从类别名称出发，先以人类可读术语识别模型依赖的虚假属性，再追踪其影响至细粒度注意力组件以定位编码位置，并隔离优先关注虚假属性而非类别证据的组件，通过闭式权重编辑选择性移除其影响；无需偏差先验或任务图像，WeFix+可在有未标注图像时以视觉证据支撑同一过程。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在三个基准和九个CLIP骨干网络上，WeFix相比无偏差先验的最强基线将平均最差组准确率提升11.3个百分点，同时使目标计算可解释。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>WeFix能够发现未知捷径并以可解释、定向的权重编辑方式移除其影响，在不依赖偏差先验或任务图像的情况下有效提升最差组性能。</p></div>
   </details>
 </article>
   </div>
@@ -154,19 +152,19 @@
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 1</p>
-    <h3 class="paper-title">Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning</h3>
-    <p class="paper-authors">Md Salman Shamil, Md Adnan Arefeen</p>
+    <h3 class="paper-title">EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning</h3>
+    <p class="paper-authors">Mingyue Yu, Tianyidan Xie, Yanlun Peng, Xin Huang, Jun Zhou, Peiyu Wang, Ying Tai, Zili Yi</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.CL</p>
+      <p class="meta-item"><span>Published</span>2026-12-11</p>
+      <p class="meta-item"><span>Updated</span>2026-12-11</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>该论文指出，仅凭任务准确率不变无法证明视频大模型视觉token剪枝的有效性，因为预测结果可能大幅变化；建议评估时加入均匀随机对照和配对、长度鲁棒的行为度量。</p>
+    <p class="paper-tldr"><span>TLDR</span>提出EvaMM多模态记忆框架，通过构建证据笔记与事件层级结构并支持关系化检索，提升长视频推理的准确率与效率。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.37419v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.37419v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.18196v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.18196v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -175,29 +173,29 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Visual tokens dominate the KV cache of Video-LLMs, making their pruning a common efficiency strategy whose validity is typically established by showing that task accuracy is preserved. A flat accuracy curve does not imply preserved behaviour: across twelve pruning configurations on NExT-QA, up to 27% of predictions change while accuracy moves only marginally. Accuracy also fails to separate uniform-random selection from attention-based criteria, whereas a paired, label-free divergence measure against the model&#x27;s own full-cache generation separates them with a clear margin. On MSR-VTT captioning, pruned captions become far less able to identify which video they describe (R@1 33.0% to 15.4%) and more generic in vocabulary, and truncating full-cache captions to the same length does not reproduce this loss. The reference-based metrics we report show no consistent degradation, tracking caption length instead of content. We recommend that pruning evaluations report a uniform-random control alongside any attention-based criterion, together with at least one paired, length-robust behavioural measure.</p>
+      <p>Long-video reasoning requires locating specific details in extensive video content, where important moments can be buried among similar recurring activities. Distinguishing and interpreting these details often depends on related context, while complex questions may require bringing together related evidence from different parts of the video. We introduce EvaMM, a multimodal memory framework for relational evidence access during memory construction and retrieval. During construction, EvaMM groups mutually supporting observations around a shared focus into an Evidence Note, and dynamically organizes related Notes into an Event spanning a coherent activity. During retrieval, a match on either a Note or an Event summary returns the corresponding Event together with all of its Notes, providing related evidence from the surrounding activity. To retrieve evidence across events, EvaMM can use relations expressed or implied by the question to link multiple Event searches or anchor a search to previously retrieved instances. EvaMM outperforms the strongest baselines across three long-video question-answering benchmarks, achieving 78.6%, 78.0%, and 80.0% accuracy on EgoLifeQA, Ego-R1 Bench, and Video-MME (Long), respectively, with gains of 8.0, 4.7, and 2.3 percentage points. EvaMM also improves inference efficiency over the compared long-video memory systems, with fewer retrieval rounds and lower input token consumption per question.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>视觉token主导Video-LLM的KV缓存，剪枝是常见效率策略，但其有效性通常仅通过任务准确率保持来验证；作者质疑这种评估方式的充分性。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>在NExT-QA上测试十二种剪枝配置，比较预测变化与准确率变化；使用配对、无标签的散度度量对比剪枝与全缓存生成；在MSR-VTT字幕任务上分析剪枝对视频识别能力和词汇通用性的影响，并与截断全缓存字幕对照。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>NExT-QA上最多27%预测改变而准确率仅微动；准确率无法区分均匀随机与基于注意力的选择，而配对散度度量能清晰区分；MSR-VTT上剪枝字幕视频识别R@1从33.0%降至15.4%且词汇更通用，截断全缓存字幕不能复现该损失；参考指标无一致退化，仅跟踪字幕长度。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>剪枝评估应报告均匀随机对照和至少一个配对、长度鲁棒的行为度量，而非仅依赖准确率或参考指标。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>长视频推理需在大量内容中定位关键细节，这些细节常被相似重复活动掩盖，且需结合上下文及跨片段证据，现有方法难以有效关联和检索相关证据。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>EvaMM在记忆构建阶段将相互支持的观察围绕共同焦点组织为证据笔记（Evidence Note），并动态将相关笔记组织为事件（Event）；检索阶段匹配笔记或事件摘要时返回对应事件及其全部笔记，并利用问题表达或隐含的关系链接多个事件搜索或锚定已检索实例，实现跨事件证据检索。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在EgoLifeQA、Ego-R1 Bench和Video-MME（Long）三个长视频问答基准上分别达到78.6%、78.0%和80.0%准确率，较最强基线提升8.0、4.7和2.3个百分点，同时检索轮次更少、每题输入token消耗更低。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>EvaMM通过关系化证据组织与检索，在长视频问答中同时提升了准确率和推理效率，优于现有长视频记忆系统。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 2</p>
-    <h3 class="paper-title">Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026</h3>
-    <p class="paper-authors">Andreas Goulas, Ioannis Patras, Vasileios Mezaris</p>
+    <h3 class="paper-title">EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices</h3>
+    <p class="paper-authors">Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item"><span>Published</span>2026-12-10</p>
+      <p class="meta-item"><span>Updated</span>2026-12-10</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>本文提出一种面向视频LLM的并行推理时缩放方法，通过在不同时空分辨率下并行生成并共享logits，结合自一致性解码与少样本提示，在TREC 2026视频问答任务中提升多选与开放生成性能，且延迟影响适中。</p>
+    <p class="paper-tldr"><span>TLDR</span>本文提出EfficientStream，一种流式视频大语言模型，通过缓存上下文、按块存储、混合模型仅从注意力层驱逐旧块并将键值存盘、以及时序校正训练，避免每步重建上下文的冗余计算，实现实时流式视频理解、长时记忆检索与按事件单次作答，在准确率-延迟前沿上取得新进展。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.37299v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.37299v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.17232v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.17232v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -206,30 +204,29 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniques that increase inference-time compute via multiple parallel generations. In this paper, we present a novel parallel scaling approach for Video LLMs with reasoning, developed for the CERTH-ITI participation in the TREC 2026 Video Question Answering (VQA) track. We address both multiple-choice (MC) and open-ended answer generation (AG) video QA tasks, which require spatio-temporal reasoning and audio-visual understanding. In contrast to prior work that uses a fixed spatio-temporal resolution across all parallel generation streams, our proposed approach observes the input video under varying spatio-temporal resolutions to capture complementary aspects of the input signal. Information is shared between the $P$ parallel streams by averaging the logits at each decoding step. Motivated by self-consistency decoding, we perform up to $D$ sequential generation attempts, each conditioned on $P$ jointly processed streams, and rank the accepted answers by frequency. For the AG task, we perform training-free adaptation via few-shot prompting by independently sampling examples for each stream and generation attempt, further increasing the diversity of the parallel generations. We report and analyze the results of 4 AG and 5 MC runs submitted to TREC 2026, observing performance gains for the main two-stream parallel configurations over the single-stream Chain-of-Thought baselines. Finally, we report approximate run durations and recorded generation times per submitted answer, observing a modest latency impact when scaling to $P=2$ parallel generations.</p>
+      <p>A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each chunk once, and is trained to answer once per event. It caches the context and, in hybrid models, evicts old chunks only from the attention layers. Evicted keys and values go to disk, and a question about the past places them back without re-encoding any frame. We trace early and redundant answers to training streams that end at the answer and do not show the model its mistakes. Timing correction extends these streams past the answer and trains on the model&#x27;s rollouts, relabeling only its wrong answers, which raises OVO-Timing F1 by 7.8%. By avoiding redundant work, EfficientStream sets a new accuracy-latency frontier among streaming video LLMs. On a GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding its context, at comparable accuracy. On an iPhone 17 Pro, EfficientStream-0.8B streams live video for an hour on 8% of the battery, with a time to first token of 0.12 s. Code and models will be released. Code: https://github.com/ahmedheakl/EfficientStream</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>现有并行推理时缩放方法在所有并行生成流中使用固定时空分辨率，未能充分利用视频信号中互补的时空信息；本文旨在通过变化时空分辨率观察输入视频，提升视频LLM的时空推理与音视频理解能力。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>对输入视频采用不同时空分辨率进行P路并行生成，每步解码时对logits取平均实现流间信息共享；受自一致性解码启发，进行最多D次顺序生成尝试，每次基于P路联合处理流，并按答案频率排序；开放生成任务采用免训练少样本提示，每流和每次尝试独立采样示例以增加多样性。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>在TREC 2026提交的4个开放生成和5个多选运行中，主要双流并行配置相比单流思维链基线取得性能提升；报告了运行时长与生成时间，扩展至P=2时延迟影响适中。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>变化时空分辨率的并行推理时缩放能有效提升视频LLM在视频问答中的表现，双流配置在性能与延迟间取得较好平衡，为视频LLM推理时缩放提供了新思路。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>手机或智能眼镜上的视频助手需跟上摄像头节奏、检索久远事件并仅在适当时机发言，而现有流式视频LLM至少缺失其一：每步重建上下文慢于实时、仅保留近期帧会遗忘过去、多数模型在等待事件前就作答且事件后仍持续作答。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>EfficientStream不每步重建上下文，每块仅存储一次，并训练为每个事件只回答一次；缓存上下文，在混合模型中仅从注意力层驱逐旧块，被驱逐的键值写入磁盘，针对过去的问题可将其放回而无需重新编码任何帧；针对过早与冗余回答，采用时序校正：将训练流延伸至答案之后，并在模型自身rollout上训练，仅对错误答案重新标注。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>时序校正使OVO-Timing F1提升7.8%；在GPU上，缓存使EfficientStream-0.8B比重建上下文快2.6倍且准确率相当；在iPhone 17 Pro上，EfficientStream-0.8B以8%电量流式处理实时视频一小时，首token时间为0.12秒；在流式视频LLM中确立了新的准确率-延迟前沿。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>通过避免冗余工作，EfficientStream在保持准确率的同时显著降低延迟与能耗，满足流式视频助手实时性、长时记忆与适时作答的需求，代码与模型将开源。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 3</p>
-    <h3 class="paper-title">Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning</h3>
-    <p class="paper-authors">Zinuo Li, Yongxin Guo, Xin Li, Hao Tan, Zhao Zhong, Liefeng Bo, Mohammed Bennamoun, Farid Boussaid, Qiuhong Ke</p>
+    <h3 class="paper-title">SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering</h3>
+    <p class="paper-authors">Naixuan Huang, Huihui Fang, Ziyuan Yang, Si Yong Yeo, Zhiqi Shen</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.CL</p>
+      <p class="meta-item"><span>Published</span>2026-12-10</p>
+      <p class="meta-item"><span>Updated</span>2026-12-11</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>提出SODA框架，利用VideoLLM自身的任务不对称性和信息不对称性，通过双流审计与自监督在线策略蒸馏，让模型自我批判并精炼视频描述，无需昂贵标注或外部教师。</p>
+    <p class="paper-tldr"><span>TLDR</span>该论文提出SEAL（Surgical Evidence Auditing pipeLine），一种显式证据瓶颈流水线，将手术视频问答分解为语义证据构建、问题感知证据审计和受审计结构线索引导的答案生成三个阶段，以解决现有MLLM黑盒推理缺乏证据可审计性与忠实性的问题。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.36990v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.36990v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.17180v2" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.17180v2" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -238,12 +235,12 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Video captioning directly reflects a Video Large Language Model&#x27;s perception, making caption fidelity a strong proxy for audio-visual grounding. Existing approaches often rely on costly annotations or stronger external teachers, limiting scalability. In this paper, we instead explore whether a VideoLLM can improve its own captions by exploiting structure already present within the model through self-supervision. Our exploration builds on two asymmetries we observe in current VideoLLMs. The first is a task asymmetry: captioning requires broad open-ended perception, whereas question answering narrows reasoning to specific dimensions. The second is an information asymmetry: the same model reasons more reliably with richer context or higher-fidelity audio-visual inputs. Motivated by these observations, we propose SODA (Self-Supervised On-Policy Distillation via Dual-Stream Auditing), a framework that enables a VideoLLM to critique and refine its own captions. A student first produces an initial caption from a low-budget video view, followed by a dual-stream audit: a Caption QA Stream identifies factual errors, and a Video QA Stream detects omitted content. Conditioned on this Revision QA Bank, a teacher using a larger input budget rewrites the caption, and the refined outputs are distilled back into the student. Experiments suggest that, despite training only on the captioning objective, SODA improves caption fidelity, reduces hallucination, and remains competitive on general video understanding.</p>
+      <p>Surgical scene understanding is essential for training junior surgeons and supporting decision-making in surgical robotics. Advances in multimodal large language models (MLLMs) have driven the development of surgical video question answering (VQA). However, existing methods typically map a video-question pair directly to an answer through a single black-box forward pass, leaving visual evidence selection, evidence auditing, and reasoning hidden within opaque internal representations. Post-hoc explanations may expose plausible evidence after prediction, but they neither verify whether a correct answer is grounded in faithful evidence nor allow audited evidence to guide answer generation. To address this problem, we propose SEAL (Surgical Evidence Auditing pipeLine), an explicit evidence-bottleneck pipeline that decomposes the video-to-answer process into three auditable stages. First, we transform the original visual representations of surgical video clips into structured semantic evidence and task-specialized feature groups. Next, a question-aware evidence auditing module audits this evidence at both the semantic and feature levels, assessing the relevance, reliability, and feature utility of each piece of evidence for the current question and generating an inspectable structure cue. Finally, the VLM generates answers under the joint guidance of the visual clip and the audited structure cue. The structure cue is produced before the answer and directly participates in answer generation. Experiments on CataractVQA and PSI-AVA show that SEAL consistently improves overall performance, outperforming the strongest fine-tuned baselines by up to 7.74 percentage points in Overall Accuracy and 11.48 percentage points in Overall F1, while remaining effective across different answer models and input modalities, demonstrating its applicability to different surgical datasets and question taxonomies.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>视频描述直接反映VideoLLM的感知能力，描述保真度是音视频 grounding 的强代理。现有方法依赖昂贵标注或更强外部教师，可扩展性受限。作者探索VideoLLM能否利用模型内部已有结构，通过自监督提升自身描述质量。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>SODA（Self-Supervised On-Policy Distillation via Dual-Stream Auditing）：学生模型从低预算视频视图生成初始描述；双流审计中，Caption QA Stream识别事实错误，Video QA Stream检测遗漏内容；基于Revision QA Bank，使用更大输入预算的教师模型重写描述；精炼输出蒸馏回学生模型。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>实验表明，尽管仅用描述目标训练，SODA提升了描述保真度、减少了幻觉，并在通用视频理解任务上保持竞争力。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>VideoLLM可通过自监督利用内部结构自我改进描述，SODA框架有效且无需外部标注或教师，为可扩展的视频描述保真度提升提供了新途径。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>现有手术视频问答方法将视频-问题对通过单次黑盒前向传播直接映射为答案，视觉证据选择、证据审计与推理过程隐藏于不透明的内部表示中；事后解释虽能暴露看似合理的证据，但无法验证正确答案是否基于忠实证据，也不能让经审计的证据指导答案生成。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>SEAL将视频到答案的过程分解为三个可审计阶段：首先将手术视频片段的原始视觉表示转化为结构化语义证据和任务专用特征组；其次由问题感知证据审计模块在语义与特征两个层面审计证据，评估每项证据对当前问题的相关性、可靠性和特征效用，并生成可检查的结构线索；最后VLM在视觉片段与经审计结构线索的联合引导下生成答案，结构线索在答案生成前产生并直接参与生成。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在CataractVQA和PSI-AVA数据集上，SEAL持续提升整体性能，相比最强微调基线在Overall Accuracy上最高提升7.74个百分点，在Overall F1上最高提升11.48个百分点，且在不同答案模型和输入模态下均保持有效。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>SEAL通过显式证据瓶颈实现可审计的手术视频问答，验证了经审计证据引导答案生成的有效性，并展现出跨手术数据集与问题分类体系的适用性。</p></div>
   </details>
 </article>
   </div>
@@ -258,18 +255,18 @@
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 1</p>
-    <h3 class="paper-title">OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection</h3>
-    <p class="paper-authors">Siyuan Dai, Jing Hao, Jiahao Bao, Xinpeng Lu, Yuxuan Fan, Liang You, Shuaibo Li, Jie Huang, Ming Hu, Kuo Feng Hung, Liang Zhan</p>
+    <h3 class="paper-title">BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation</h3>
+    <p class="paper-authors">Abdullah Arafat Miah, Navid Khoshavi, Yu Bi</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-11-27</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
+      <p class="meta-item"><span>Published</span>2026-12-10</p>
+      <p class="meta-item"><span>Updated</span>2026-12-10</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>该论文提出OralDetect Suite，一个用于跨模态开放词汇口腔病变检测的开放模型家族，通过构建大规模口腔图像-文本对数据集并引入模态特殊标记和模态条件语义校准模块，解决了通用视觉-语言模型在口腔领域跨模态临床场景中语义混淆的问题，并在新构建的基准上超越通用和领域特定基线。</p>
+    <p class="paper-tldr"><span>TLDR</span>本文提出BadRoute，首个针对视觉-语言检索增强生成（VL-RAG）系统的后门攻击，通过在查询图像和文档图像上优化不可感知的视觉触发器，使触发查询检索到攻击者投毒文档，实现高达100%的投毒文档检索率和80.1%的端到端攻击成功率，且对干净准确率影响很小。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2611.36898v1" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2611.36898v1" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.16247v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.16247v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -278,31 +275,29 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Vision-language foundation models excel on general-domain, vision-centric benchmarks, yet computer-aided oral image analysis is clinically important and practical but remains underexplored. General models lack oral domain knowledge, and oral diagnosis relies on multiple fine-grained semantics. Especially in the cross-modality clinical setting, where the same textual concept maps to different visual evidence across modalities, e.g., ``caries&#x27;&#x27; denotes a discolored surface in an intraoral photograph but a radiolucency on a radiograph. Consequently, general-domain detectors transfer poorly, and naively fine-tuning general foundation models with multi-modal datasets may conflate text semantics with visual semantics. To this end, we present OralDetect Suite, an open model family for open-vocabulary oral condition detection across modalities. We curate and purify 718,839 dental image-text pairs, 466,951 of them diagnostic images from eight modalities, and pretrain OralDetect, which couples an OralCLIP vision-language model with an OralBERT text encoder. To address the cross-modality gap, we inject a modality special token into the vision tower and a modality-conditioned semantic calibration module into the text tower. We further build cross-modality benchmarks for open-vocabulary detection and vision-language retrieval. Our proposed OralDetect family surpasses general-domain and domain-specific baselines on both benchmarks. All data, benchmarks, and models will be released to the community.</p>
+      <p>Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language knowledge base introduces a new attack surface. To examine the security vulnerabilities of VL-RAG systems, we propose BadRoute, the first backdoor attack on VL-RAG. BadRoute optimizes a pair of imperceptible visual triggers, stamped on the query image and on the document image, that pull the two embeddings close together irrespective of image content, so that a triggered query retrieves the attacker&#x27;s poisoned documents while a clean query retrieves only clean ones. We develop this trigger optimization in both training-based and training-free settings. We further propose a poisoned document construction method that induces the backdoor behavior in the victim VLM, and extend BadRoute to a multi-target setting in which multiple trigger pairs are optimized, allowing the adversary to steer the VLM toward several distinct attacker-defined answers for the same query simply by changing the query trigger. Across multiple VQA benchmarks, retrievers and VLMs, BadRoute attains up to 100\% poisoned-document retrieval and 80.1\% end-to-end attack success while leaving clean accuracy largely unaffected, and remains effective under multiple defenses. The code is publicly available at https://github.com/SiSL-URI/BadRoute.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>通用视觉-语言基础模型在通用领域视觉基准上表现优异，但计算机辅助口腔图像分析临床重要且实用却探索不足。通用模型缺乏口腔领域知识，口腔诊断依赖多粒度语义，尤其在跨模态临床场景中，同一文本概念在不同模态下对应不同视觉证据（如“龋齿”在口内照片中为变色表面，在X光片中为透射区），导致通用检测器迁移效果差，朴素微调通用基础模型可能混淆文本语义与视觉语义。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>构建并清洗718,839个牙科图像-文本对（其中466,951张为来自八种模态的诊断图像），预训练OralDetect模型，耦合OralCLIP视觉-语言模型与OralBERT文本编码器。为解决跨模态差距，在视觉塔中注入模态特殊标记，在文本塔中引入模态条件语义校准模块。进一步构建跨模态开放词汇检测和视觉-语言检索基准。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>提出的OralDetect系列在两个基准上均超越通用领域和领域特定基线。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>OralDetect Suite有效解决了口腔跨模态开放词汇检测中的领域知识和语义混淆问题，所有数据、基准和模型将开源发布以促进社区发展。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>VL-RAG被广泛用于提升视觉-语言模型在知识密集型任务上的性能，但引入外部视觉-语言知识库带来了新的攻击面，现有研究尚未系统考察VL-RAG系统的安全漏洞。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>BadRoute优化一对不可感知的视觉触发器，分别嵌入查询图像和文档图像，使二者嵌入向量无论图像内容如何都相互靠近，从而让触发查询检索到投毒文档而干净查询只检索干净文档；触发器优化涵盖基于训练和无训练两种设置；进一步提出投毒文档构造方法以在受害VLM中诱导后门行为，并扩展到多目标设置，通过优化多对触发器并更换查询触发器来引导VLM输出多个不同的攻击者指定答案。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在多个VQA基准、检索器和VLM上，BadRoute实现最高100%的投毒文档检索率和80.1%的端到端攻击成功率，同时基本不影响干净准确率，并在多种防御下仍然有效。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>VL-RAG系统存在可被后门攻击利用的安全漏洞，BadRoute证明了视觉触发器可有效操纵检索与生成结果，凸显了该领域防御研究的必要性。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 2</p>
-    <h3 class="paper-title">ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport</h3>
-    <p class="paper-authors">Quoc-Khang Tran, Minh-Thien Nguyen, Nguyen-Khang Pham</p>
+    <h3 class="paper-title">FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis</h3>
+    <p class="paper-authors">Khang Nguyen Quoc, Trang V. Nguyen, Luyl-Da Quach, David Harwath, Phuong D. Dao</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-02-26</p>
-      <p class="meta-item"><span>Updated</span>2026-11-27</p>
-      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI · cs.CL</p>
+      <p class="meta-item"><span>Published</span>2026-12-10</p>
+      <p class="meta-item"><span>Updated</span>2026-12-10</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>本文提出ViCLIP-OT，一种面向越南语图文检索的视觉-语言基础模型，通过结合CLIP式对比学习与相似图正则化最优传输损失（SIGROT）来增强跨模态全局一致性并缓解模态鸿沟，在三个越南语基准上均优于CLIP和SigLIP基线。</p>
+    <p class="paper-tldr"><span>TLDR</span>该研究提出FOLIA，一个基于多模态混合专家Transformer与Sigmoid对比学习的植物病害视觉-语言基础模型，在268,759张叶片图像上预训练，并在12个基准数据集的19项设置中16项取得最佳性能。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2602.22678v2" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2602.22678v2" target="_blank" rel="noopener noreferrer">Abstract</a>
-    <a class="paper-link" href="https://doi.org/10.1007/s00138-026-01956-0" target="_blank" rel="noopener noreferrer">DOI</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2612.15949v1" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2612.15949v1" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -311,29 +306,30 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Image-text retrieval has become a fundamental component in intelligent multimedia systems; however, most existing vision-language models are optimized for highresource languages and remain suboptimal for low-resource settings such as Vietnamese. This work introduces ViCLIP-OT, a foundation vision-language model specifically designed for Vietnamese image-text retrieval. The proposed framework integrates CLIP-style contrastive learning with a Similarity-Graph Regularized Optimal Transport (SIGROT) loss to enhance global cross-modal consistency and mitigate modality gap issues. Extensive experiments on three Vietnamese benchmarks (UITOpenViIC, KTVIC, and Crossmodal-3600) demonstrate that ViCLIP-OT consistently outperforms CLIP and SigLIP baselines in both in-domain and zero-shot settings. On UIT-OpenViIC, the model achieves an average Recall@K of 67.34%, improving upon CLIP by 5.75 percentage points. In zero-shot evaluation on Crossmodal-3600, ViCLIPOT surpasses CLIP by 11.72 percentage points. Embedding-space analysis further confirms improved alignment and reduced modality gap. The results indicate that integrating SIGROT provides an effective and scalable strategy for cross-modal retrieval in low-resource languages, offering practical implications for intelligent multimedia retrieval systems in Vietnamese and other underrepresented linguistic contexts.</p>
+      <p>Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets and architectures that treat classification, detection, and reasoning as separate problems. In this study, we developed FOLIA (FOundation model for pLant disease Image Analysis), a vision-language foundation model based on a Multimodal Mixture-of-Experts Transformer with Sigmoid-Based Contrastive Learning, designed to leverage large-scale plant pathological image and text data for plant disease detection and management. FOLIA was pretrained on the LeafMD dataset of 268,759 plant leaf images spanning 39 crops and 195 disease and healthy classes, each paired with a plant-pathology text description, using a soft-target sigmoid loss. With minimal or no further fine-tuning, FOLIA was evaluated in 19 settings across 12 independent benchmark datasets, spanning zero-shot multimodal retrieval, few-shot image classification, visual question answering, and object detection, and achieved the best performance in 16 of them. By effectively combining complementary information from plant leaf images and detailed symptom descriptions, FOLIA offers a promising tool for improving diagnostic accuracy and providing deeper insights into disease pathology to support more effective plant disease management.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>现有视觉-语言模型主要针对高资源语言优化，在越南语等低资源场景下表现欠佳，亟需专门面向越南语图文检索的模型。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>提出ViCLIP-OT框架，将CLIP式对比学习与相似图正则化最优传输损失（SIGROT）相结合，以增强全局跨模态一致性并缓解模态鸿沟问题。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>在UIT-OpenViIC、KTVIC和Crossmodal-3600三个越南语基准上，ViCLIP-OT在域内和零样本设置下均持续优于CLIP和SigLIP基线；UIT-OpenViIC上平均Recall@K达67.34%，较CLIP提升5.75个百分点；Crossmodal-3600零样本评估中较CLIP提升11.72个百分点；嵌入空间分析证实对齐改善且模态鸿沟减小。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>集成SIGROT为低资源语言跨模态检索提供了一种有效且可扩展的策略，对越南语及其他代表性不足语言环境的智能多媒体检索系统具有实际意义。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>叶片图像病害诊断受视觉歧义限制，不同病原体常产生近乎相同的症状，单任务视觉模型难以区分；多模态视觉-语言模型虽有潜力，但受限于标注数据稀缺，且现有架构将分类、检测与推理割裂处理。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>构建FOLIA（植物病害图像分析基础模型），采用多模态混合专家Transformer与基于Sigmoid的对比学习，在LeafMD数据集（268,759张叶片图像，覆盖39种作物、195个病害与健康类别，每张配对植物病理文本描述）上以软目标Sigmoid损失进行预训练，并在极少或无微调条件下评估。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在12个独立基准数据集的19项设置中（涵盖零样本多模态检索、少样本图像分类、视觉问答和目标检测），FOLIA在16项中取得最佳性能。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>FOLIA有效融合叶片图像与详细症状描述的互补信息，可提升诊断准确性并加深对病害病理的理解，为更有效的植物病害管理提供有力工具。</p></div>
   </details>
 </article>
 <article class="paper-card" data-paper-card>
   <header class="paper-head">
     <p class="paper-index">No. 3</p>
-    <h3 class="paper-title">ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge</h3>
-    <p class="paper-authors">Yijie Lin, Guofeng Ding, Haochen Zhou, Haobin Li, Mouxing Yang, Xi Peng</p>
+    <h3 class="paper-title">MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval</h3>
+    <p class="paper-authors">Xintao Zong, Wenxuan Liu, Jianhao Ding, Zhaofei Yu, Tiejun Huang</p>
     <div class="paper-meta-inline">
       <p class="meta-item"><span>Source</span>arxiv</p>
-      <p class="meta-item"><span>Published</span>2026-02-10</p>
-      <p class="meta-item"><span>Updated</span>2026-11-26</p>
+      <p class="meta-item"><span>Published</span>2026-10-08</p>
+      <p class="meta-item"><span>Updated</span>2026-12-10</p>
+      <p class="meta-item taxonomy-item"><span>Class</span><strong class="primary-tag">cs.CV</strong> · cs.AI</p>
     </div>
-    <p class="paper-tldr"><span>TLDR</span>论文提出ARK基准，从知识领域和推理技能两个维度诊断多模态检索，发现知识密集与推理密集检索间存在显著差距，细粒度视觉与空间推理是持续瓶颈。</p>
+    <p class="paper-tldr"><span>TLDR</span>该论文提出MSGAT（多头脉冲图注意力网络）与Sim-Fuse相似度空间融合策略，用于脉冲神经网络（SNN）的图像-文本检索，在Flickr30K和MSCOCO上超越现有SNN基线及匹配设置下的ANN方法，且仅用两个时间步即可达到与ANN相当或更优的性能，图注意力模块理论能耗降低55%。</p>
   </header>
   <div class="paper-links has-links">
-    <a class="paper-link" href="https://arxiv.org/pdf/2602.09839v3" target="_blank" rel="noopener noreferrer">PDF</a>
-    <a class="paper-link" href="https://arxiv.org/abs/2602.09839v3" target="_blank" rel="noopener noreferrer">Abstract</a>
+    <a class="paper-link" href="https://arxiv.org/pdf/2610.11526v3" target="_blank" rel="noopener noreferrer">PDF</a>
+    <a class="paper-link" href="https://arxiv.org/abs/2610.11526v3" target="_blank" rel="noopener noreferrer">Abstract</a>
   </div>
   <details class="paper-details" data-paper-details>
     <summary class="details-summary">
@@ -342,12 +338,12 @@
     </summary>
     <div class="detail-block">
       <h4>Abstract</h4>
-      <p>Existing multimodal retrieval benchmarks largely emphasize semantic matching on daily-life images and offer limited diagnostics of professional knowledge and complex reasoning. To address this gap, we introduce ARK, a benchmark designed to analyze multimodal retrieval from two complementary perspectives: (i) knowledge domains (five domains with 17 subtypes), which characterize the content and expertise retrieval relies on, and (ii) reasoning skills (six categories), which characterize the type of inference over multimodal evidence required to identify the correct candidate. Specifically, ARK evaluates retrieval with both unimodal and multimodal queries and candidates, covering 16 heterogeneous visual data types. To avoid shortcut matching during evaluation, most queries are paired with targeted hard negatives that require multi-step reasoning. We evaluate 25 representative text-based and multimodal retrievers and observe a pronounced gap between knowledge- and reasoning-intensive retrieval, with fine-grained visual and spatial reasoning as persistent bottlenecks. We further show that enhancements such as re-ranking, rewriting, and agentic retrieval yield consistent gains, but substantial headroom remains.</p>
+      <p>Spiking neural networks (SNNs) offer an energy-efficient computing paradigm through sparse event-driven computation, showing great potential for efficient multimodal learning. However, applying SNNs to high-level multimodal tasks, such as image-text retrieval (ITR), remains challenging, since sparse spike representations make it difficult to capture semantic structures required for cross-modal alignment. Existing spiking ITR methods rely on local alignment and additional soft-label supervision during training, while lacking awareness of structural and multi-granularity relationships. To address these issues, we propose a Multi-head Spiking Graph Attention Network (MSGAT) for structural modeling and equip it with dynamic attention heads to capture complementary relational patterns and enable spike-driven graph reasoning and aggregation. However, within a two-branch multi-granularity fusion framework, the fine-grained spike representations generated by MSGAT are sparse and discrete, whereas the global representations are continuous, making conventional feature-level fusion susceptible to interference across heterogeneous representations. Therefore, we introduce Sim-Fuse, a similarity-space fusion alignment strategy integrating coarse- and fine-grained matching relations while avoiding direct fusion of heterogeneous representations. Experiments on Flickr30K and MSCOCO show our method outperforms ANN methods under matched settings and existing SNN retrieval baselines. Moreover, with only two time steps, our SNN achieves comparable or superior performance to its ANN counterpart while reducing the theoretical energy consumption of the graph attention module by 55\%. The code is available at https://github.com/zxt6174/MSGAT.</p>
     </div>
-    <div class="detail-block"><h4>Motivation</h4><p>现有多模态检索基准主要关注日常图像的语义匹配，缺乏对专业知识与复杂推理的诊断能力。</p></div>
-    <div class="detail-block"><h4>Method</h4><p>构建ARK基准，包含5个知识领域（17个子类型）和6类推理技能，支持单模态与多模态查询及候选，覆盖16种异构视觉数据类型；多数查询配有针对性强负例以避免捷径匹配，并评估25个代表性文本与多模态检索器。</p></div>
-    <div class="detail-block"><h4>Result</h4><p>知识密集与推理密集检索间存在明显差距，细粒度视觉与空间推理是持续瓶颈；重排序、重写和智能体检索等增强手段带来一致增益，但仍存在较大提升空间。</p></div>
-    <div class="detail-block"><h4>Conclusion</h4><p>ARK为多模态检索提供了知识域与推理技能的双视角诊断，揭示了现有检索器在复杂推理上的不足，并指出未来改进方向。</p></div>
+    <div class="detail-block"><h4>Motivation</h4><p>SNN具有稀疏事件驱动计算的高能效优势，但应用于图像-文本检索（ITR）等高层次多模态任务时，稀疏脉冲表示难以捕捉跨模态对齐所需的语义结构；现有脉冲ITR方法依赖局部对齐和额外软标签监督，缺乏对结构性与多粒度关系的感知。</p></div>
+    <div class="detail-block"><h4>Method</h4><p>提出多头脉冲图注意力网络（MSGAT）进行结构建模，配备动态注意力头以捕捉互补关系模式并实现脉冲驱动的图推理与聚合；在双分支多粒度融合框架中，针对细粒度脉冲表示稀疏离散而全局表示连续、传统特征级融合易受异构表示干扰的问题，引入Sim-Fuse相似度空间融合对齐策略，整合粗粒度与细粒度匹配关系，避免直接融合异构表示。</p></div>
+    <div class="detail-block"><h4>Result</h4><p>在Flickr30K和MSCOCO上的实验表明，该方法在匹配设置下优于ANN方法及现有SNN检索基线；仅用两个时间步，SNN即可达到与其ANN对应模型相当或更优的性能，同时图注意力模块的理论能耗降低55%。</p></div>
+    <div class="detail-block"><h4>Conclusion</h4><p>MSGAT结合Sim-Fuse有效解决了SNN在多模态检索中的结构建模与异构表示融合难题，验证了脉冲神经网络在高层次多模态任务中兼顾性能与能效的可行性。</p></div>
   </details>
 </article>
   </div>
